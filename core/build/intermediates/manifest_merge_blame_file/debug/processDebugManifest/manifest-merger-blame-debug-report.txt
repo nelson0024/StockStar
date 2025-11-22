@@ -1,0 +1,19 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.nelson.stockstar.core" >
+4
+5    <uses-sdk android:minSdkVersion="28" />
+6
+7    <application>
+7-->D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml:3:5-8:19
+8        <activity
+8-->D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml:4:9-7:79
+9            android:name="com.nelson.stockstar.core.navigation.RouteActivity"
+9-->D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml:5:13-53
+10            android:exported="false"
+10-->D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml:6:13-37
+11            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+11-->D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml:7:13-76
+12    </application>
+13
+14</manifest>

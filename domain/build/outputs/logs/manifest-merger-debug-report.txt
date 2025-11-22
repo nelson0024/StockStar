@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\AndroidStudioProjects\StockStar\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest17090901635907857989.xml:2:13-83
+INJECTED from D:\AndroidStudioProjects\StockStar\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest17090901635907857989.xml:2:13-83
+	package
+		INJECTED from D:\AndroidStudioProjects\StockStar\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest17090901635907857989.xml
+	xmlns:android
+		ADDED from D:\AndroidStudioProjects\StockStar\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest17090901635907857989.xml:2:23-81
+uses-sdk
+INJECTED from D:\AndroidStudioProjects\StockStar\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest17090901635907857989.xml reason: use-sdk injection requested
+INJECTED from D:\AndroidStudioProjects\StockStar\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest17090901635907857989.xml
+INJECTED from D:\AndroidStudioProjects\StockStar\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest17090901635907857989.xml
+	android:targetSdkVersion
+		INJECTED from D:\AndroidStudioProjects\StockStar\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest17090901635907857989.xml
+	android:minSdkVersion
+		INJECTED from D:\AndroidStudioProjects\StockStar\domain\build\intermediates\tmp\ProcessLibraryManifest\debug\tempAndroidManifest17090901635907857989.xml

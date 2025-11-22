@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.nelson.stockstar.core" >
+
+    <uses-sdk android:minSdkVersion="28" />
+
+    <application>
+        <activity
+            android:name="com.nelson.stockstar.core.navigation.RouteActivity"
+            android:exported="false"
+            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+    </application>
+
+</manifest>

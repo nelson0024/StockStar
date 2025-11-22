@@ -1,0 +1,26 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml:2:1-9:12
+INJECTED from D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml:2:1-9:12
+	package
+		INJECTED from D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml:2:11-69
+application
+ADDED from D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml:3:5-8:19
+activity#com.nelson.stockstar.core.navigation.RouteActivity
+ADDED from D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml:4:9-7:79
+	android:exported
+		ADDED from D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml:6:13-37
+	android:theme
+		ADDED from D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml:7:13-76
+	android:name
+		ADDED from D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml:5:13-53
+uses-sdk
+INJECTED from D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml
+INJECTED from D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\AndroidStudioProjects\StockStar\core\src\main\AndroidManifest.xml
